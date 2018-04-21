@@ -1,1 +1,3 @@
-Welcome to the Id3 wiki!
+# ID3.NET Wiki
+
+[[Supported ID3 v2.3 frames|Supported-ID3-v2.3-frames]]
