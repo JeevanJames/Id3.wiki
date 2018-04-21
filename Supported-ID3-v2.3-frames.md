@@ -1,4 +1,3 @@
-# ID3 v2.3 Frame Support History
 Due to the time-consuming nature of adding support for each ID3 frame supported by v2.3 of the [ID3 standard](http://www.id3.org/id3v2.3.0), we've decided to have incremental releases in the 0.x version range, culminating in a fully-supported v1.0 release.
 
 However, this does not mean that v2.3 support is broken. If the framework encounters an unrecognized frame, it is stored in a special catch-all frame class called `UnknownFrame`.
